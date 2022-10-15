@@ -10,3 +10,42 @@
 [<img src="https://f4.bcbits.com/img/a1601524202_16.jpg" width="300" height="300">](https://astrodome.bandcamp.com/album/astrodome)
 [<img src="https://f4.bcbits.com/img/a0773030194_16.jpg" width="300" height="300">](https://pigspigspigspigspigspigspigs.bandcamp.com/album/feed-the-rats-2)
 [<img src="https://f4.bcbits.com/img/a3670839676_16.jpg" width="300" height="300">](https://vapourtrial.bandcamp.com/album/vernal)
+
+
+
+https://tramcops.bandcamp.com/album/even-in-my-dreams https://f4.bcbits.com/img/a1599775128_16.jpg
+https://raglefant.bandcamp.com/album/raglefant https://f4.bcbits.com/img/a2142249888_16.jpg
+https://porticoquartet.bandcamp.com/album/knee-deep-in-the-north-sea https://f4.bcbits.com/img/a3559575270_16.jpg
+https://kissthefrog.bandcamp.com/album/dog https://f4.bcbits.com/img/a2059553865_16.jpg
+https://mangont.bandcamp.com/album/maa-sarv https://f4.bcbits.com/img/a4281642189_16.jpg
+https://doomedcity.bandcamp.com/album/poetry-of-simple-things https://f4.bcbits.com/img/a1341380695_16.jpg
+https://personalarchives.bandcamp.com/album/dub-narcotic-session-vol-ii https://f4.bcbits.com/img/a1203742602_16.jpg
+https://badcakerecords.bandcamp.com/album/supersono https://f4.bcbits.com/img/a4015290701_16.jpg
+https://inferno13.bandcamp.com/album/rise-from-the-dead https://f4.bcbits.com/img/a0406682280_16.jpg
+https://crazydoberman.bandcamp.com/album/everyone-is-rolling-down-a-hill-or-the-journey-to-the-center-of-some-arcane-mystery-and-the-engtanglements-of-the-vines-and-veins-of-the-cosmic-and-unwieldy-miliue-encountered-in-the-midst-of-tha https://f4.bcbits.com/img/a1016810136_16.jpg
+https://bakedtapes.bandcamp.com/album/one-for-the-heads https://f4.bcbits.com/img/a3232690247_16.jpg
+https://shevametal.bandcamp.com/album/the-unnamable-concept-album-2019 https://f4.bcbits.com/img/a0317027599_16.jpg
+https://neologistproductions.bandcamp.com/album/gleaming-plain https://f4.bcbits.com/img/a1840255551_16.jpg
+https://neologistproductions.bandcamp.com/album/deprimere https://f4.bcbits.com/img/a3910289373_16.jpg
+https://lurkerbias.bandcamp.com/album/symbiosis-vol-2 https://f4.bcbits.com/img/a0075776987_16.jpg
+https://deepspacedestructors.bandcamp.com/album/psychedelogy https://f4.bcbits.com/img/a1201233594_16.jpg
+https://mesarthim.bandcamp.com/album/ghost-condensate https://f4.bcbits.com/img/a0707620428_16.jpg
+https://thezavods.bandcamp.com/album/--4 https://f4.bcbits.com/img/a3402185469_16.jpg
+https://thedarkthursday.bandcamp.com/album/spider-unicorn-fogna-maxima?fbclid=IwAR1A2uJ5URQm2zWW34NKp60DCmJyD85mVf_-Mcy8y9A_okhgHSUhWeJQ2ik https://f4.bcbits.com/img/a4025633702_16.jpg
+https://gentleforce.bandcamp.com/album/a-quiet-home-meditation-works-for-kinderling-radio-vol-1 https://f4.bcbits.com/img/a2623841619_16.jpg
+http://parallelsnevertouch.bandcamp.com/album/his-death-was-so-stupid https://f4.bcbits.com/img/a4232039817_16.jpg
+https://carolinedavismusic.bandcamp.com/album/magnetic-flux https://f4.bcbits.com/img/a3958643793_16.jpg
+https://reginacollage.bandcamp.com/track/curve https://f4.bcbits.com/img/a3402940627_16.jpg
+https://psudoku.bandcamp.com/album/planetarisk-sudoku https://f4.bcbits.com/img/a1227064746_16.jpg
+https://fetisheyez.bandcamp.com/album/seeyalater-moodswing-b-sides https://f4.bcbits.com/img/a1195524779_16.jpg
+https://giraffesgiraffes.bandcamp.com/album/memory-lame https://f4.bcbits.com/img/a0605327415_16.jpg
+https://indigoage.bandcamp.com/album/the-indigo-age-and-the-infinite-universe https://f4.bcbits.com/img/a2263710214_16.jpg
+https://astralindustries.bandcamp.com/ https://f4.bcbits.com/img/0009519565_21.jpg
+https://nearr.bandcamp.com/album/history-repeats-itself https://f4.bcbits.com/img/a3186668331_16.jpg
+https://theclap.bandcamp.com/album/1 https://f4.bcbits.com/img/a2710214665_16.jpg
+https://fatass.bandcamp.com/album/past-is-lost-forever https://f4.bcbits.com/img/a3128713821_16.jpg
+https://alreadydeadtapes.bandcamp.com/album/adventures-of-mammals https://f4.bcbits.com/img/a3832542688_16.jpg
+https://alreadydeadtapes.bandcamp.com/album/rain-song https://f4.bcbits.com/img/a1384566509_16.jpg
+https://yogocop.bandcamp.com/album/midsummer https://f4.bcbits.com/img/a2757829964_16.jpg
+https://fetisheyez.bandcamp.com/album/living-room https://f4.bcbits.com/img/a2879165425_16.jpg
+https://sunwatchers.bandcamp.com/album/hauslive-1-sunwatchers-at-cafe-mustache-4-13-2019 https://f4.bcbits.com/img/a1908680473_16.jpg
