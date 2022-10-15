@@ -12,8 +12,16 @@
 [<img src="https://f4.bcbits.com/img/a3670839676_16.jpg" width="300" height="300">](https://vapourtrial.bandcamp.com/album/vernal)
 
 
+[<img src="https://tramcops.bandcamp.com/album/even-in-my-dreams" width="300" height="300">](https://f4.bcbits.com/img/a1599775128_16.jpg)
+[<img src="" width="300" height="300">]()
+[<img src="" width="300" height="300">]()
+[<img src="" width="300" height="300">]()
+[<img src="" width="300" height="300">]()
+[<img src="" width="300" height="300">]()
+[<img src="" width="300" height="300">]()
+[<img src="" width="300" height="300">]()
 
-https://tramcops.bandcamp.com/album/even-in-my-dreams https://f4.bcbits.com/img/a1599775128_16.jpg
+ 
 https://raglefant.bandcamp.com/album/raglefant https://f4.bcbits.com/img/a2142249888_16.jpg
 https://porticoquartet.bandcamp.com/album/knee-deep-in-the-north-sea https://f4.bcbits.com/img/a3559575270_16.jpg
 https://kissthefrog.bandcamp.com/album/dog https://f4.bcbits.com/img/a2059553865_16.jpg
