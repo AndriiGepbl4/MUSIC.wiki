@@ -10,35 +10,34 @@
 [<img src="https://f4.bcbits.com/img/a1601524202_16.jpg" width="300" height="300">](https://astrodome.bandcamp.com/album/astrodome)
 [<img src="https://f4.bcbits.com/img/a0773030194_16.jpg" width="300" height="300">](https://pigspigspigspigspigspigspigs.bandcamp.com/album/feed-the-rats-2)
 [<img src="https://f4.bcbits.com/img/a3670839676_16.jpg" width="300" height="300">](https://vapourtrial.bandcamp.com/album/vernal)
+[<img src="https://f4.bcbits.com/img/a2142249888_16.jpg" width="300" height="300">](https://tramcops.bandcamp.com/album/even-in-my-dreams)
+[<img src="https://f4.bcbits.com/img/a1599775128_16.jpg" width="300" height="300">](https://raglefant.bandcamp.com/album/raglefant)
 
-
-[<img src="https://tramcops.bandcamp.com/album/even-in-my-dreams" width="300" height="300">](https://f4.bcbits.com/img/a1599775128_16.jpg)
+[<img src="https://f4.bcbits.com/img/a3559575270_16.jpg" width="300" height="300">](https://porticoquartet.bandcamp.com/album/knee-deep-in-the-north-sea)
+[<img src="https://f4.bcbits.com/img/a0406682280_16.jpg" width="300" height="300">](https://inferno13.bandcamp.com/album/rise-from-the-dead)
+[<img src="https://f4.bcbits.com/img/a4015290701_16.jpg" width="300" height="300">](https://badcakerecords.bandcamp.com/album/supersono)
+[<img src="https://f4.bcbits.com/img/a1203742602_16.jpg" width="300" height="300">](https://personalarchives.bandcamp.com/album/dub-narcotic-session-vol-ii)
+[<img src="https://f4.bcbits.com/img/a1341380695_16.jpg" width="300" height="300">](https://doomedcity.bandcamp.com/album/poetry-of-simple-things)
+[<img src="https://f4.bcbits.com/img/a4281642189_16.jpg" width="300" height="300">](https://mangont.bandcamp.com/album/maa-sarv)
+[<img src="https://f4.bcbits.com/img/a2059553865_16.jpg" width="300" height="300">](https://kissthefrog.bandcamp.com/album/dog)
+[<img src="https://f4.bcbits.com/img/a1016810136_16.jpg" width="300" height="300">](https://crazydoberman.bandcamp.com/album/everyone-is-rolling-down-a-hill-or-the-journey-to-the-center-of-some-arcane-mystery-and-the-engtanglements-of-the-vines-and-veins-of-the-cosmic-and-unwieldy-miliue-encountered-in-the-midst-of-tha)
+[<img src="https://f4.bcbits.com/img/a3232690247_16.jpg" width="300" height="300">](https://bakedtapes.bandcamp.com/album/one-for-the-heads)
+[<img src="https://f4.bcbits.com/img/a0317027599_16.jpg" width="300" height="300">](https://shevametal.bandcamp.com/album/the-unnamable-concept-album-2019)
+[<img src="https://f4.bcbits.com/img/a1840255551_16.jpg" width="300" height="300">](https://neologistproductions.bandcamp.com/album/gleaming-plain)
+[<img src="https://neologistproductions.bandcamp.com/album/deprimere" width="300" height="300">](https://f4.bcbits.com/img/a3910289373_16.jpg)
+[<img src="https://lurkerbias.bandcamp.com/album/symbiosis-vol-2" width="300" height="300">](https://f4.bcbits.com/img/a0075776987_16.jpg)
+[<img src="https://f4.bcbits.com/img/a1201233594_16.jpg" width="300" height="300">](https://deepspacedestructors.bandcamp.com/album/psychedelogy)
+[<img src="https://f4.bcbits.com/img/a0707620428_16.jpg" width="300" height="300">](https://mesarthim.bandcamp.com/album/ghost-condensate)
+[<img src="https://f4.bcbits.com/img/a3402185469_16.jpg" width="300" height="300">](https://thezavods.bandcamp.com/album/--4)
 [<img src="" width="300" height="300">]()
 [<img src="" width="300" height="300">]()
 [<img src="" width="300" height="300">]()
 [<img src="" width="300" height="300">]()
 [<img src="" width="300" height="300">]()
 [<img src="" width="300" height="300">]()
-[<img src="" width="300" height="300">]()
+ 
 
  
-https://raglefant.bandcamp.com/album/raglefant https://f4.bcbits.com/img/a2142249888_16.jpg
-https://porticoquartet.bandcamp.com/album/knee-deep-in-the-north-sea https://f4.bcbits.com/img/a3559575270_16.jpg
-https://kissthefrog.bandcamp.com/album/dog https://f4.bcbits.com/img/a2059553865_16.jpg
-https://mangont.bandcamp.com/album/maa-sarv https://f4.bcbits.com/img/a4281642189_16.jpg
-https://doomedcity.bandcamp.com/album/poetry-of-simple-things https://f4.bcbits.com/img/a1341380695_16.jpg
-https://personalarchives.bandcamp.com/album/dub-narcotic-session-vol-ii https://f4.bcbits.com/img/a1203742602_16.jpg
-https://badcakerecords.bandcamp.com/album/supersono https://f4.bcbits.com/img/a4015290701_16.jpg
-https://inferno13.bandcamp.com/album/rise-from-the-dead https://f4.bcbits.com/img/a0406682280_16.jpg
-https://crazydoberman.bandcamp.com/album/everyone-is-rolling-down-a-hill-or-the-journey-to-the-center-of-some-arcane-mystery-and-the-engtanglements-of-the-vines-and-veins-of-the-cosmic-and-unwieldy-miliue-encountered-in-the-midst-of-tha https://f4.bcbits.com/img/a1016810136_16.jpg
-https://bakedtapes.bandcamp.com/album/one-for-the-heads https://f4.bcbits.com/img/a3232690247_16.jpg
-https://shevametal.bandcamp.com/album/the-unnamable-concept-album-2019 https://f4.bcbits.com/img/a0317027599_16.jpg
-https://neologistproductions.bandcamp.com/album/gleaming-plain https://f4.bcbits.com/img/a1840255551_16.jpg
-https://neologistproductions.bandcamp.com/album/deprimere https://f4.bcbits.com/img/a3910289373_16.jpg
-https://lurkerbias.bandcamp.com/album/symbiosis-vol-2 https://f4.bcbits.com/img/a0075776987_16.jpg
-https://deepspacedestructors.bandcamp.com/album/psychedelogy https://f4.bcbits.com/img/a1201233594_16.jpg
-https://mesarthim.bandcamp.com/album/ghost-condensate https://f4.bcbits.com/img/a0707620428_16.jpg
-https://thezavods.bandcamp.com/album/--4 https://f4.bcbits.com/img/a3402185469_16.jpg
 https://thedarkthursday.bandcamp.com/album/spider-unicorn-fogna-maxima?fbclid=IwAR1A2uJ5URQm2zWW34NKp60DCmJyD85mVf_-Mcy8y9A_okhgHSUhWeJQ2ik https://f4.bcbits.com/img/a4025633702_16.jpg
 https://gentleforce.bandcamp.com/album/a-quiet-home-meditation-works-for-kinderling-radio-vol-1 https://f4.bcbits.com/img/a2623841619_16.jpg
 http://parallelsnevertouch.bandcamp.com/album/his-death-was-so-stupid https://f4.bcbits.com/img/a4232039817_16.jpg
